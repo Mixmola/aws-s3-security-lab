@@ -40,9 +40,9 @@ The screenshots folder contains visual evidence of the AWS configurations and IA
 
 | Screenshot | Description |
 |---|---|
-| 01-block-public-access.png.png | S3 Block Public Access configuration |
-| 02-default-encryption.png.png | Default server-side encryption using SSE-S3 |
-| 03-bucket-versioning.png.png | S3 bucket versioning enabled |
-| 04-iam-least-privilege-policy.png.png | Custom IAM policy JSON |
-| 05-test-user-permissions.png.png | IAM test user and attached policy |
-| 06-iam-policy-simulator-results.png.png | Results of five IAM permission simulations |
+| [![01](screenshots/01-block-public-access.png.png)](screenshots/01-block-public-access.png.png) | S3 Block Public Access configuration |
+| [![02](screenshots/02-default-encryption.png.png)](screenshots/02-default-encryption.png.png) | Default server-side encryption using SSE-S3 |
+| [![03](screenshots/03-bucket-versioning.png.png)](screenshots/03-bucket-versioning.png.png) | S3 bucket versioning enabled |
+| [![04](screenshots/04-iam-least-privilege-policy.png.png)](screenshots/04-iam-least-privilege-policy.png.png) | Custom IAM policy JSON |
+| [![05](screenshots/05-test-user-permissions.png.png)](screenshots/05-test-user-permissions.png.png) | IAM test user and attached policy |
+| [![06](screenshots/06-iam-policy-simulator-results.png.png)](screenshots/06-iam-policy-simulator-results.png.png) | Results of five IAM permission simulations |
