@@ -25,8 +25,7 @@ The project was created as part of my journey into cloud security, where I am de
 
 <badge color="success">Hands-on lab completed</badge>
 
-Initial S3 security configurations and IAM permission simulations have been completed. Further validation and documentation are ongoing.
-
+Initial S3 security configurations and IAM permission simulations have been completed. 
 ## Learning Approach
 
 I believe in learning by doing. This repository documents my practical exercises, configurations, challenges, findings, and lessons learned as I build my foundation in cloud security.
